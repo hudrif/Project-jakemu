@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__unreal-mcp__list_toolsets",
+      "mcp__unreal-mcp__describe_toolset",
+      "mcp__unreal-mcp__call_tool",
+      "PowerShell(git-lfs *)",
+      "PowerShell(Invoke-WebRequest -Uri \"https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe\" -OutFile \"$env:USERPROFILE\\\\Downloads\\\\Git-installer.exe\" -UseBasicParsing; Write-Output \"Downloaded to: $env:USERPROFILE\\\\Downloads\\\\Git-installer.exe\")",
+      "PowerShell(Start-Process \"$env:USERPROFILE\\\\Downloads\\\\Git-installer.exe\")",
+      "PowerShell(git lfs *)",
+      "PowerShell($git = \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\"; $gitlfs = \"C:\\\\Program Files\\\\Git\\\\mingw64\\\\bin\\\\git-lfs.exe\"; & $git lfs version)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "unreal-mcp"
+  ]
+}
